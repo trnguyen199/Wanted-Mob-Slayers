@@ -1,0 +1,49 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "frame": "wantedmobslayers:block/bounty_board_frame",
+    "front": "wantedmobslayers:block/bounty_board_front",
+    "particle": "wantedmobslayers:block/bounty_board_frame"
+  },
+  "elements": [
+    {
+      "name": "left_post",
+      "from": [1, 0, 7],
+      "to": [3, 16, 9],
+      "faces": {
+        "north": { "uv": [0, 0, 2, 16], "texture": "#frame" },
+        "east":  { "uv": [2, 0, 4, 16], "texture": "#frame" },
+        "south": { "uv": [0, 0, 2, 16], "texture": "#frame" },
+        "west":  { "uv": [2, 0, 4, 16], "texture": "#frame" },
+        "up":    { "uv": [0, 0, 2, 2], "texture": "#frame" },
+        "down":  { "uv": [0, 0, 2, 2], "texture": "#frame" }
+      }
+    },
+    {
+      "name": "right_post",
+      "from": [13, 0, 7],
+      "to": [15, 16, 9],
+      "faces": {
+        "north": { "uv": [0, 0, 2, 16], "texture": "#frame" },
+        "east":  { "uv": [2, 0, 4, 16], "texture": "#frame" },
+        "south": { "uv": [0, 0, 2, 16], "texture": "#frame" },
+        "west":  { "uv": [2, 0, 4, 16], "texture": "#frame" },
+        "up":    { "uv": [0, 0, 2, 2], "texture": "#frame" },
+        "down":  { "uv": [0, 0, 2, 2], "texture": "#frame" }
+      }
+    },
+    {
+      "name": "board_panel",
+      "from": [2, 4, 6],
+      "to": [14, 15, 10],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#front" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#front" },
+        "east":  { "uv": [4, 2, 8, 13], "texture": "#frame" },
+        "west":  { "uv": [4, 2, 8, 13], "texture": "#frame" },
+        "up":    { "uv": [2, 6, 14, 10], "texture": "#frame" },
+        "down":  { "uv": [2, 6, 14, 10], "texture": "#frame" }
+      }
+    }
+  ]
+}

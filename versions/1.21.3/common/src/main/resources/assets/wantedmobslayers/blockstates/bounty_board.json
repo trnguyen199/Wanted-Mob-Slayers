@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "wantedmobslayers:block/bounty_board" },
+    "facing=east": { "model": "wantedmobslayers:block/bounty_board", "y": 90 },
+    "facing=south": { "model": "wantedmobslayers:block/bounty_board", "y": 180 },
+    "facing=west": { "model": "wantedmobslayers:block/bounty_board", "y": 270 }
+  }
+}

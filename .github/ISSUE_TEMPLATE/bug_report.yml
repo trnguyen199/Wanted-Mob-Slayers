@@ -1,0 +1,54 @@
+name: Báo lỗi
+description: Báo cáo lỗi hoặc sự cố khi chơi với Wanted Mob Slayers.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: input
+    id: minecraft-version
+    attributes:
+      label: Phiên bản Minecraft
+      placeholder: "1.21.1"
+    validations:
+      required: true
+  - type: input
+    id: mod-version
+    attributes:
+      label: Phiên bản Wanted Mob Slayers
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: mod-loader
+    attributes:
+      label: Mod Loader
+      options:
+        - Fabric
+        - Forge
+        - NeoForge
+    validations:
+      required: true
+  - type: textarea
+    id: other-mods
+    attributes:
+      label: Các mod cài chung
+      description: Liệt kê mod và phiên bản của chúng, hoặc cho biết nếu đang thử với riêng mod này.
+      placeholder: "Fabric API 0.116.18+1.21.1, ..."
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Mô tả lỗi
+      description: Cho biết các bước tái hiện và kết quả bạn mong đợi.
+      placeholder: Các bước tái hiện lỗi...
+    validations:
+      required: true
+  - type: input
+    id: crash-log
+    attributes:
+      label: Link crash log
+      description: Tải log lên mclo.gs, Pastebin hoặc dịch vụ chia sẻ văn bản tương tự rồi dán link tại đây.
+      placeholder: "https://mclo.gs/..."
+    validations:
+      required: true

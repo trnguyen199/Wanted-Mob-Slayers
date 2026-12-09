@@ -1,0 +1,48 @@
+plugins {
+    id 'fabric-loom' version '1.10.5'
+}
+
+base {
+    archivesName = "${mod_id}-fabric"
+}
+
+loom {
+    runs {
+        client {
+            client()
+            setConfigName("Fabric Client")
+            ideConfigGenerated(true)
+            runDir("run")
+        }
+        server {
+            server()
+            setConfigName("Fabric Server")
+            ideConfigGenerated(true)
+            runDir("run")
+        }
+    }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:${project.fabric_loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+}
+
+processResources {
+    def expandProps = [
+            "version": project.mod_version,
+            "mod_id": project.mod_id,
+            "mod_name": project.mod_name,
+            "mod_author": project.mod_author,
+            "mod_description": project.mod_description,
+            "mod_license": project.mod_license,
+            "minecraft_version": project.minecraft_version,
+            "fabric_loader_version": project.fabric_loader_version
+    ]
+    inputs.properties(expandProps)
+    filesMatching(['fabric.mod.json']) {
+        expand(expandProps)
+    }
+}

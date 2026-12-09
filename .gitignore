@@ -1,0 +1,27 @@
+# Gradle
+.gradle/
+**/.gradle/
+build/
+**/build/
+
+# Minecraft development runs and generated release jars
+run/
+runs/
+releases/*.jar
+releases/**/*.jar
+
+# IDEs
+.idea/
+**/.idea/
+*.iml
+.vscode/
+**/.vscode/
+out/
+**/out/
+
+# Logs
+*.log
+
+# Local showcase video (too large for regular Git)
+/videos/wanted_mob_slayers_short_en_60fps.mp4
+
